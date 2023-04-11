@@ -4,7 +4,7 @@
 
 ## Requisitos no funcionales:
 
-- (11) The system must be available in English and Spanish. (The data themselves are not required to be available in several languages, only the messages that the system displays.)
+- (11) The system must be available in English and Spanish. (The data themselves are not required to be available in several languages, only the messages that the system displays.) ✅
 - (12) The list of applications should be rendered in an accordion layout, and they must be somehow differentiated by their status.
 - (18) Trips that start in less than one week should be highlighted in the trip list page, using a distinctive format.
 - (19) Trip display pages should include a countdown timer that informs the user about the time left for the trip to start (e.g., days, hours and minutes)
@@ -14,7 +14,7 @@
 ## Requisitos funcionales
 
 - (6) An actor who is not authenticated must be able to:
-  - (6.2) **Browse the list of trips and display them**
+  - (6.2) **Browse the list of trips and display them** ✅
   - (6.3) **Search for trips using a single key word that must be contained either in their tickers, titles, or descriptions**
 
 - (8) An actor who is authenticated as a manager must be able to:
@@ -37,7 +37,7 @@
     - The top 10 key words that the explorers indicate in their finders.
 
 - (23) An actor who is authenticated as a sponsor must be able to:
-  - (23.1) Manage his or her sponsorships, which includes **listing**, displaying, creating, modifying, and deleting them.
+  - (23.1) Manage his or her sponsorships, which includes **listing**, **displaying**, creating, modifying, and deleting them.
 
 ## Testing
 
