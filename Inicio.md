@@ -47,7 +47,7 @@ A testing suite that includes at least the following functional tests:
   - Create a trip with description “Jungle party”, price 1000 €, publication date 23/06/21, start date 01/07/21 and end date 06/07/21.
   - Create a trip with description “Jungle party”, price 1000 €, publication date 23/06/21, start date 01/07/21 and end date 06/02/21 (it should fail).
 - Trip display
-  - Display a trip of your choice.
+  - **Display a trip of your choice.** ✅
 - Applications list
-  - List the applications of a trip that has at least two applications.
-  - List the applications of a trip that has no applications.
+  - **List the applications of a trip that has at least two applications.**
+  - **List the applications of a trip that has no applications.**
