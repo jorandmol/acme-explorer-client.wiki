@@ -18,8 +18,8 @@
   - (6.3) **Search for trips using a single key word that must be contained either in their tickers, titles, or descriptions**
 
 - (8) An actor who is authenticated as a manager must be able to:
-  - (8.1) Manage an arbitrary number of trips, which includes creating and **listing** them, and modifying or deleting them as long as it is at least 10 days before the starting date.
-  - (8.2) Manage the applications for the trips that they manage, which includes **listing** them and changing their status from “PENDING” to “REJECTED” or “DUE”.
+  - (8.1) Manage an arbitrary number of trips, which includes creating and **listing** them, and modifying or deleting them as long as it is at least 10 days before the starting date. ✅
+  - (8.2) Manage the applications for the trips that they manage, which includes **listing** them and changing their status from “PENDING” to “REJECTED” or “DUE”. ✅
 
 - (9) An actor who is authenticated as an explorer must be able to:
   - (9.2) **List the applications that he or she’s made, grouped by status**
