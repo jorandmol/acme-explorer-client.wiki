@@ -1,7 +1,3 @@
-¡Bienvenido a la wiki de acme-explorer-client!
-
-# Entrega II - Display
-
 ## Requisitos no funcionales:
 
 - ✔ (11) The system must be available in English and Spanish. (The data themselves are not required to be available in several languages, only the messages that the system displays.)
