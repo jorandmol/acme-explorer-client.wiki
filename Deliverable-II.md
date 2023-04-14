@@ -45,5 +45,5 @@ A testing suite that includes at least the following functional tests:
 - Trip display
   - ✔ **Display a trip of your choice.**
 - Applications list
-  - **List the applications of a trip that has at least two applications.**
-  - **List the applications of a trip that has no applications.**
+  - ✔ **List the applications of a trip that has at least two applications.**
+  - ✔ **List the applications of a trip that has no applications.**
