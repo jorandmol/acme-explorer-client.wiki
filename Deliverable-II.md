@@ -21,14 +21,14 @@
   - ✔ (9.2) **List the applications that he or she’s made, grouped by status**
 
 - (10) An actor who is authenticated as an administrator must be able to:
-  - (10.2) **Display a dashboard with the following information:**
+  - ✔ (10.2) **Display a dashboard with the following information:**
     - The average, the minimum, the maximum, and the standard deviation of the number of trips managed per manager.
     - The average, the minimum, the maximum, and the standard deviation of the number of applications per trip.
     - The average, the minimum, the maximum, and the standard deviation of the price of the trips.
     - The ratio of applications grouped by status.
 
 - (15) An actor who is authenticated as an administrator must be able to:
-  - (15.1) **Display a dashboard with the following information:**
+  - ✔ (15.1) **Display a dashboard with the following information:**
     - The average price range that explorers indicate in their finders.
     - The top 10 key words that the explorers indicate in their finders.
 
