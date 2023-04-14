@@ -11,7 +11,7 @@
 
 - (6) An actor who is not authenticated must be able to:
   - ✔ (6.2) **Browse the list of trips and display them**
-  - (6.3) **Search for trips using a single key word that must be contained either in their tickers, titles, or descriptions**
+  - ✔ (6.3) **Search for trips using a single key word that must be contained either in their tickers, titles, or descriptions**
 
 - (8) An actor who is authenticated as a manager must be able to:
   - ✔ (8.1) Manage an arbitrary number of trips, which includes creating and **listing** them, and modifying or deleting them as long as it is at least 10 days before the starting date.
