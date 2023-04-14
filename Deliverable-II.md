@@ -1,7 +1,7 @@
 ## Requisitos no funcionales:
 
 - ✔ (11) The system must be available in English and Spanish. (The data themselves are not required to be available in several languages, only the messages that the system displays.)
-- (12) The list of applications should be rendered in an accordion layout, and they must be somehow differentiated by their status.
+- ✔ (12) The list of applications should be rendered in an accordion layout, and they must be somehow differentiated by their status.
 - (18) Trips that start in less than one week should be highlighted in the trip list page, using a distinctive format.
 - (19) Trip display pages should include a countdown timer that informs the user about the time left for the trip to start (e.g., days, hours and minutes)
 - (26) Whenever a trip is displayed, a random already paid sponsorship must be selected and its banner shown, if any.
@@ -18,7 +18,7 @@
   - ✔ (8.2) Manage the applications for the trips that they manage, which includes **listing** them and changing their status from “PENDING” to “REJECTED” or “DUE”.
 
 - (9) An actor who is authenticated as an explorer must be able to:
-  - (9.2) **List the applications that he or she’s made, grouped by status**
+  - ✔ (9.2) **List the applications that he or she’s made, grouped by status**
 
 - (10) An actor who is authenticated as an administrator must be able to:
   - (10.2) **Display a dashboard with the following information:**
