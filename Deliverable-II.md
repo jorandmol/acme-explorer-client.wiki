@@ -4,7 +4,7 @@
 - ✔ (12) The list of applications should be rendered in an accordion layout, and they must be somehow differentiated by their status.
 - ✔ (18) Trips that start in less than one week should be highlighted in the trip list page, using a distinctive format.
 - (19) Trip display pages should include a countdown timer that informs the user about the time left for the trip to start (e.g., days, hours and minutes)
-- (26) Whenever a trip is displayed, a random already paid sponsorship must be selected and its banner shown, if any.
+- ✔ (26) Whenever a trip is displayed, a random already paid sponsorship must be selected and its banner shown, if any.
 - ✔ (27) Whenever an explorer displays his or her favourite lists, the trips that are not available anymore either because they have been expired or cancelled, should been displayed as disabled. If the trip is about to take place, they must be somehow highlighted
 
 ## Requisitos funcionales
